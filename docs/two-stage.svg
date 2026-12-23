@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="590" viewBox="0 0 940 590" role="img" aria-labelledby="title desc">
+<title id="title">Attack recall on the February UNSW-NB15 capture</title>
+<desc id="desc">Percentage of each attack type correctly named. The two-stage model improves seven types and loses recall on Exploits and Fuzzers.</desc>
+<rect width="940" height="590" rx="16" fill="#f7fafc"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="24" y="40" font-size="26" font-weight="700" fill="#153542" text-anchor="start">Which attacks did the model name correctly?</text>
+<text x="24" y="69" font-size="16" font-weight="400" fill="#153542" text-anchor="start">UNSW-NB15   /   February capture   /   Recall by attack type   /   Detector cutoff 0.90</text>
+<text x="24" y="110" font-size="16" font-weight="700" fill="#153542" text-anchor="start">Attack type</text>
+<text x="201" y="110" font-size="14" font-weight="400" fill="#153542" text-anchor="middle">0%</text>
+<path d="M201 122 v384" stroke="#cddce3"/>
+<text x="301" y="110" font-size="14" font-weight="400" fill="#153542" text-anchor="middle">25%</text>
+<path d="M301 122 v384" stroke="#cddce3"/>
+<text x="401" y="110" font-size="14" font-weight="400" fill="#153542" text-anchor="middle">50%</text>
+<path d="M401 122 v384" stroke="#cddce3"/>
+<text x="501" y="110" font-size="14" font-weight="400" fill="#153542" text-anchor="middle">75%</text>
+<path d="M501 122 v384" stroke="#cddce3"/>
+<text x="601" y="110" font-size="14" font-weight="400" fill="#153542" text-anchor="middle">100%</text>
+<path d="M601 122 v384" stroke="#cddce3"/>
+<text x="702" y="110" font-size="15" font-weight="700" fill="#64748b" text-anchor="end">One stage</text>
+<text x="808" y="110" font-size="15" font-weight="700" fill="#006b66" text-anchor="end">Two stages</text>
+<text x="915" y="110" font-size="15" font-weight="700" fill="#153542" text-anchor="end">Change</text>
+<text x="24" y="147" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Analysis</text>
+<rect x="201" y="131" width="2.98" height="9" rx="2" fill="#64748b"/>
+<text x="702" y="147" font-size="16" font-weight="700" fill="#64748b" text-anchor="end">0.74%</text>
+<rect x="201" y="143" width="76.43" height="9" rx="2" fill="#006b66"/>
+<text x="808" y="147" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">19.11%</text>
+<text x="915" y="147" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">+18.36</text>
+<text x="24" y="190" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Backdoor</text>
+<rect x="201" y="174" width="13.82" height="9" rx="2" fill="#64748b"/>
+<text x="702" y="190" font-size="16" font-weight="700" fill="#64748b" text-anchor="end">3.45%</text>
+<rect x="201" y="186" width="207.02" height="9" rx="2" fill="#006b66"/>
+<text x="808" y="190" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">51.75%</text>
+<text x="915" y="190" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">+48.30</text>
+<text x="24" y="233" font-size="16" font-weight="400" fill="#153542" text-anchor="start">DoS</text>
+<rect x="201" y="217" width="28.76" height="9" rx="2" fill="#64748b"/>
+<text x="702" y="233" font-size="16" font-weight="700" fill="#64748b" text-anchor="end">7.19%</text>
+<rect x="201" y="229" width="86.37" height="9" rx="2" fill="#006b66"/>
+<text x="808" y="233" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">21.59%</text>
+<text x="915" y="233" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">+14.40</text>
+<text x="24" y="276" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Exploits</text>
+<rect x="201" y="260" width="331.68" height="9" rx="2" fill="#64748b"/>
+<text x="702" y="276" font-size="16" font-weight="700" fill="#64748b" text-anchor="end">82.92%</text>
+<rect x="201" y="272" width="211.98" height="9" rx="2" fill="#006b66"/>
+<text x="808" y="276" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">53.00%</text>
+<text x="915" y="276" font-size="16" font-weight="700" fill="#ab3f21" text-anchor="end">-29.92</text>
+<text x="24" y="319" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Fuzzers</text>
+<rect x="201" y="303" width="275.82" height="9" rx="2" fill="#64748b"/>
+<text x="702" y="319" font-size="16" font-weight="700" fill="#64748b" text-anchor="end">68.96%</text>
+<rect x="201" y="315" width="90.77" height="9" rx="2" fill="#006b66"/>
+<text x="808" y="319" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">22.69%</text>
+<text x="915" y="319" font-size="16" font-weight="700" fill="#ab3f21" text-anchor="end">-46.26</text>
+<text x="24" y="362" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Generic</text>
+<rect x="201" y="346" width="393.69" height="9" rx="2" fill="#64748b"/>
+<text x="702" y="362" font-size="16" font-weight="700" fill="#64748b" text-anchor="end">98.42%</text>
+<rect x="201" y="358" width="393.75" height="9" rx="2" fill="#006b66"/>
+<text x="808" y="362" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">98.44%</text>
+<text x="915" y="362" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">+0.01</text>
+<text x="24" y="405" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Reconnaissance</text>
+<rect x="201" y="389" width="302.68" height="9" rx="2" fill="#64748b"/>
+<text x="702" y="405" font-size="16" font-weight="700" fill="#64748b" text-anchor="end">75.67%</text>
+<rect x="201" y="401" width="317.01" height="9" rx="2" fill="#006b66"/>
+<text x="808" y="405" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">79.25%</text>
+<text x="915" y="405" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">+3.58</text>
+<text x="24" y="448" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Shellcode</text>
+<rect x="201" y="432" width="262.73" height="9" rx="2" fill="#64748b"/>
+<text x="702" y="448" font-size="16" font-weight="700" fill="#64748b" text-anchor="end">65.68%</text>
+<rect x="201" y="444" width="343.48" height="9" rx="2" fill="#006b66"/>
+<text x="808" y="448" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">85.87%</text>
+<text x="915" y="448" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">+20.19</text>
+<text x="24" y="491" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Worms</text>
+<rect x="201" y="475" width="50.67" height="9" rx="2" fill="#64748b"/>
+<text x="702" y="491" font-size="16" font-weight="700" fill="#64748b" text-anchor="end">12.67%</text>
+<rect x="201" y="487" width="237.33" height="9" rx="2" fill="#006b66"/>
+<text x="808" y="491" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">59.33%</text>
+<text x="915" y="491" font-size="16" font-weight="700" fill="#006b66" text-anchor="end">+46.67</text>
+<text x="24" y="543" font-size="15" font-weight="400" fill="#153542" text-anchor="start">Change is in percentage points. Missed attacks and wrong names both count as errors.</text>
+<text x="24" y="568" font-size="15" font-weight="400" fill="#153542" text-anchor="start">The cutoff was explored after reviewing earlier results. See the report for counts and limitations.</text>
+</g>
+</svg>

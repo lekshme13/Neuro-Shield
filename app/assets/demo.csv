@@ -1,0 +1,7 @@
+network_packet_size,login_attempts,session_duration,ip_reputation_score,failed_logins,unusual_time_access,protocol_type,encryption_used,browser_type
+512,2,120,0.08,0,0,TCP,AES,Chrome
+600,8,460,0.98,5,1,UDP,None,Unknown
+390,3,61,0.21,0,0,UDP,DES,Firefox
+723,6,51,0.94,3,1,TCP,None,Unknown
+410,1,350,0.04,0,0,ICMP,AES,Edge
+280,2,140,0.19,0,0,TCP,AES,Safari

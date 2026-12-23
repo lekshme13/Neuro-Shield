@@ -1,0 +1,9 @@
+* text=auto
+*.onnx binary
+*.jar binary
+*.png binary
+*.svg text eol=lf
+*.csv text eol=lf
+*.yml text eol=lf
+app/android/gradlew text eol=lf
+*.bat text eol=crlf

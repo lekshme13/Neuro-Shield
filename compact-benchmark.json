@@ -1,0 +1,39 @@
+{
+  "dataset_file": "cybersecurity_intrusion_data.csv",
+  "dataset_sha256": "ef92832692c7ad45225d38f637a6a5c2d26d39a10157654b6c56c61a7850d0f7",
+  "validation_folds": 5,
+  "split_seed": 42,
+  "validation_normal_rows": 4218,
+  "validation_attack_rows": 3411,
+  "validation_false_alert_limit": 0.005,
+  "export_check_rows": 1908,
+  "scikit_learn_version": "1.9.1",
+  "models": {
+    "baseline": {
+      "trees": 100,
+      "minimum_leaf_size": 1,
+      "onnx_bytes": 8085235,
+      "export_max_score_difference": 6.556510925292969e-07,
+      "validation_cutoff": 0.52,
+      "validation": {
+        "false_alerts": 21,
+        "false_alert_rate": 0.004978662873399715,
+        "missed_attacks": 811,
+        "attack_recall": 0.7622398123717384
+      }
+    },
+    "compact": {
+      "trees": 40,
+      "minimum_leaf_size": 2,
+      "onnx_bytes": 2293228,
+      "export_max_score_difference": 4.198816088152313e-07,
+      "validation_cutoff": 0.4957677738927739,
+      "validation": {
+        "false_alerts": 21,
+        "false_alert_rate": 0.004978662873399715,
+        "missed_attacks": 814,
+        "attack_recall": 0.761360304895925
+      }
+    }
+  }
+}

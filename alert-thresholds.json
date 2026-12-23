@@ -1,0 +1,167 @@
+{
+  "dataset_file": "cybersecurity_intrusion_data.csv",
+  "dataset_sha256": "ef92832692c7ad45225d38f637a6a5c2d26d39a10157654b6c56c61a7850d0f7",
+  "model": "random_forest",
+  "alert_rule": "score >= threshold",
+  "validation_rows": 7629,
+  "validation_normal_rows": 4218,
+  "validation_attack_rows": 3411,
+  "step_1_test_rows_excluded": 1908,
+  "validation_folds": 5,
+  "split_seed": 42,
+  "scikit_learn_version": "1.9.1",
+  "thresholds": [
+    {
+      "threshold": 0.05,
+      "false_alerts": 4098,
+      "missed_attacks": 25,
+      "attacks_flagged": 3386,
+      "attack_recall": 0.9926707710348871,
+      "false_positive_rate": 0.9715504978662873
+    },
+    {
+      "threshold": 0.1,
+      "false_alerts": 3514,
+      "missed_attacks": 160,
+      "attacks_flagged": 3251,
+      "attack_recall": 0.9530929346232776,
+      "false_positive_rate": 0.8330962541488858
+    },
+    {
+      "threshold": 0.15,
+      "false_alerts": 2575,
+      "missed_attacks": 330,
+      "attacks_flagged": 3081,
+      "attack_recall": 0.9032541776605101,
+      "false_positive_rate": 0.6104788999525842
+    },
+    {
+      "threshold": 0.2,
+      "false_alerts": 1726,
+      "missed_attacks": 504,
+      "attacks_flagged": 2907,
+      "attack_recall": 0.8522427440633246,
+      "false_positive_rate": 0.4091986723565671
+    },
+    {
+      "threshold": 0.25,
+      "false_alerts": 1033,
+      "missed_attacks": 628,
+      "attacks_flagged": 2783,
+      "attack_recall": 0.8158897683963647,
+      "false_positive_rate": 0.2449027975343765
+    },
+    {
+      "threshold": 0.3,
+      "false_alerts": 573,
+      "missed_attacks": 702,
+      "attacks_flagged": 2709,
+      "attack_recall": 0.7941952506596306,
+      "false_positive_rate": 0.13584637268847796
+    },
+    {
+      "threshold": 0.35,
+      "false_alerts": 314,
+      "missed_attacks": 759,
+      "attacks_flagged": 2652,
+      "attack_recall": 0.7774846086191732,
+      "false_positive_rate": 0.07444286391654813
+    },
+    {
+      "threshold": 0.4,
+      "false_alerts": 149,
+      "missed_attacks": 786,
+      "attacks_flagged": 2625,
+      "attack_recall": 0.7695690413368513,
+      "false_positive_rate": 0.035324798482693216
+    },
+    {
+      "threshold": 0.45,
+      "false_alerts": 59,
+      "missed_attacks": 798,
+      "attacks_flagged": 2613,
+      "attack_recall": 0.7660510114335972,
+      "false_positive_rate": 0.013987671882408724
+    },
+    {
+      "threshold": 0.5,
+      "false_alerts": 29,
+      "missed_attacks": 809,
+      "attacks_flagged": 2602,
+      "attack_recall": 0.7628261506889475,
+      "false_positive_rate": 0.006875296348980559
+    },
+    {
+      "threshold": 0.55,
+      "false_alerts": 11,
+      "missed_attacks": 812,
+      "attacks_flagged": 2599,
+      "attack_recall": 0.761946643213134,
+      "false_positive_rate": 0.0026078710289236607
+    },
+    {
+      "threshold": 0.6,
+      "false_alerts": 5,
+      "missed_attacks": 819,
+      "attacks_flagged": 2592,
+      "attack_recall": 0.7598944591029023,
+      "false_positive_rate": 0.0011853959222380276
+    },
+    {
+      "threshold": 0.65,
+      "false_alerts": 0,
+      "missed_attacks": 822,
+      "attacks_flagged": 2589,
+      "attack_recall": 0.7590149516270889,
+      "false_positive_rate": 0.0
+    },
+    {
+      "threshold": 0.7,
+      "false_alerts": 0,
+      "missed_attacks": 824,
+      "attacks_flagged": 2587,
+      "attack_recall": 0.7584286133098798,
+      "false_positive_rate": 0.0
+    },
+    {
+      "threshold": 0.75,
+      "false_alerts": 0,
+      "missed_attacks": 825,
+      "attacks_flagged": 2586,
+      "attack_recall": 0.7581354441512753,
+      "false_positive_rate": 0.0
+    },
+    {
+      "threshold": 0.8,
+      "false_alerts": 0,
+      "missed_attacks": 832,
+      "attacks_flagged": 2579,
+      "attack_recall": 0.7560832600410436,
+      "false_positive_rate": 0.0
+    },
+    {
+      "threshold": 0.85,
+      "false_alerts": 0,
+      "missed_attacks": 848,
+      "attacks_flagged": 2563,
+      "attack_recall": 0.7513925535033714,
+      "false_positive_rate": 0.0
+    },
+    {
+      "threshold": 0.9,
+      "false_alerts": 0,
+      "missed_attacks": 898,
+      "attacks_flagged": 2513,
+      "attack_recall": 0.7367340955731457,
+      "false_positive_rate": 0.0
+    },
+    {
+      "threshold": 0.95,
+      "false_alerts": 0,
+      "missed_attacks": 1125,
+      "attacks_flagged": 2286,
+      "attack_recall": 0.6701846965699209,
+      "false_positive_rate": 0.0
+    }
+  ]
+}

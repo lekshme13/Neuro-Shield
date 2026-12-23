@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="680" viewBox="0 0 920 680" role="img" aria-labelledby="title description">
+<title id="title">Correct label rates for all ten classes</title>
+<desc id="description">Darker green represents a higher fraction of the actual examples of the category classified correctly. Two columns per test show the model without ports and the model with port groups.</desc>
+<rect width="920" height="680" rx="16" fill="#f7fafc"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="28" y="41" font-size="25" font-weight="600" fill="#153542" text-anchor="start">How often was each label correct?</text>
+<text x="28" y="68" font-size="16" font-weight="400" fill="#153542" text-anchor="start">XGBoost   /   Full UNSW-NB15 flows   /   Correct predictions as a share of each true class</text>
+<text x="392" y="109" font-size="18" font-weight="600" fill="#153542" text-anchor="middle">Grouped test</text>
+<text x="730" y="109" font-size="18" font-weight="600" fill="#153542" text-anchor="middle">Later capture</text>
+<text x="312" y="137" font-size="15" font-weight="400" fill="#153542" text-anchor="middle">Without ports</text>
+<text x="471" y="137" font-size="15" font-weight="400" fill="#153542" text-anchor="middle">With port groups</text>
+<text x="650" y="137" font-size="15" font-weight="400" fill="#153542" text-anchor="middle">Without ports</text>
+<text x="809" y="137" font-size="15" font-weight="400" fill="#153542" text-anchor="middle">With port groups</text>
+<text x="28" y="137" font-size="15" font-weight="600" fill="#153542" text-anchor="start">True label</text>
+<text x="28" y="171" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Normal</text>
+<rect x="235" y="147" width="154" height="36" rx="5" fill="#00574f"/>
+<text x="312" y="171" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">99.7%</text>
+<rect x="394" y="147" width="154" height="36" rx="5" fill="#00574f"/>
+<text x="471" y="171" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">99.7%</text>
+<rect x="573" y="147" width="154" height="36" rx="5" fill="#00574f"/>
+<text x="650" y="171" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">98.7%</text>
+<rect x="732" y="147" width="154" height="36" rx="5" fill="#00574f"/>
+<text x="809" y="171" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">98.7%</text>
+<text x="28" y="212" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Analysis</text>
+<rect x="235" y="188" width="154" height="36" rx="5" fill="#edf2f5"/>
+<text x="312" y="212" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">5.3%</text>
+<rect x="394" y="188" width="154" height="36" rx="5" fill="#edf2f5"/>
+<text x="471" y="212" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">4.8%</text>
+<rect x="573" y="188" width="154" height="36" rx="5" fill="#edf2f5"/>
+<text x="650" y="212" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">3.2%</text>
+<rect x="732" y="188" width="154" height="36" rx="5" fill="#edf2f5"/>
+<text x="809" y="212" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">0.7%</text>
+<text x="28" y="253" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Backdoor</text>
+<rect x="235" y="229" width="154" height="36" rx="5" fill="#edf2f5"/>
+<text x="312" y="253" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">6.7%</text>
+<rect x="394" y="229" width="154" height="36" rx="5" fill="#edf2f5"/>
+<text x="471" y="253" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">8.9%</text>
+<rect x="573" y="229" width="154" height="36" rx="5" fill="#edf2f5"/>
+<text x="650" y="253" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">4.7%</text>
+<rect x="732" y="229" width="154" height="36" rx="5" fill="#edf2f5"/>
+<text x="809" y="253" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">3.5%</text>
+<text x="28" y="294" font-size="16" font-weight="400" fill="#153542" text-anchor="start">DoS</text>
+<rect x="235" y="270" width="154" height="36" rx="5" fill="#cee9e6"/>
+<text x="312" y="294" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">17.7%</text>
+<rect x="394" y="270" width="154" height="36" rx="5" fill="#cee9e6"/>
+<text x="471" y="294" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">20.9%</text>
+<rect x="573" y="270" width="154" height="36" rx="5" fill="#edf2f5"/>
+<text x="650" y="294" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">6.8%</text>
+<rect x="732" y="270" width="154" height="36" rx="5" fill="#edf2f5"/>
+<text x="809" y="294" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">7.2%</text>
+<text x="28" y="335" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Exploits</text>
+<rect x="235" y="311" width="154" height="36" rx="5" fill="#00574f"/>
+<text x="312" y="335" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">85.8%</text>
+<rect x="394" y="311" width="154" height="36" rx="5" fill="#00574f"/>
+<text x="471" y="335" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">85.7%</text>
+<rect x="573" y="311" width="154" height="36" rx="5" fill="#147c70"/>
+<text x="650" y="335" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">71.7%</text>
+<rect x="732" y="311" width="154" height="36" rx="5" fill="#147c70"/>
+<text x="809" y="335" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">82.9%</text>
+<text x="28" y="376" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Fuzzers</text>
+<rect x="235" y="352" width="154" height="36" rx="5" fill="#9bd4c9"/>
+<text x="312" y="376" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">48.8%</text>
+<rect x="394" y="352" width="154" height="36" rx="5" fill="#9bd4c9"/>
+<text x="471" y="376" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">49.1%</text>
+<rect x="573" y="352" width="154" height="36" rx="5" fill="#58b3a3"/>
+<text x="650" y="376" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">64.2%</text>
+<rect x="732" y="352" width="154" height="36" rx="5" fill="#147c70"/>
+<text x="809" y="376" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">69.0%</text>
+<text x="28" y="417" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Generic</text>
+<rect x="235" y="393" width="154" height="36" rx="5" fill="#00574f"/>
+<text x="312" y="417" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">98.3%</text>
+<rect x="394" y="393" width="154" height="36" rx="5" fill="#00574f"/>
+<text x="471" y="417" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">98.3%</text>
+<rect x="573" y="393" width="154" height="36" rx="5" fill="#00574f"/>
+<text x="650" y="417" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">98.4%</text>
+<rect x="732" y="393" width="154" height="36" rx="5" fill="#00574f"/>
+<text x="809" y="417" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">98.4%</text>
+<text x="28" y="458" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Reconnaissance</text>
+<rect x="235" y="434" width="154" height="36" rx="5" fill="#147c70"/>
+<text x="312" y="458" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">79.5%</text>
+<rect x="394" y="434" width="154" height="36" rx="5" fill="#147c70"/>
+<text x="471" y="458" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">80.5%</text>
+<rect x="573" y="434" width="154" height="36" rx="5" fill="#147c70"/>
+<text x="650" y="458" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">75.1%</text>
+<rect x="732" y="434" width="154" height="36" rx="5" fill="#147c70"/>
+<text x="809" y="458" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">75.7%</text>
+<text x="28" y="499" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Shellcode</text>
+<rect x="235" y="475" width="154" height="36" rx="5" fill="#58b3a3"/>
+<text x="312" y="499" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">62.2%</text>
+<rect x="394" y="475" width="154" height="36" rx="5" fill="#147c70"/>
+<text x="471" y="499" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">78.3%</text>
+<rect x="573" y="475" width="154" height="36" rx="5" fill="#9bd4c9"/>
+<text x="650" y="499" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">46.2%</text>
+<rect x="732" y="475" width="154" height="36" rx="5" fill="#58b3a3"/>
+<text x="809" y="499" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">65.7%</text>
+<text x="28" y="540" font-size="16" font-weight="400" fill="#153542" text-anchor="start">Worms</text>
+<rect x="235" y="516" width="154" height="36" rx="5" fill="#cee9e6"/>
+<text x="312" y="540" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">33.3%</text>
+<rect x="394" y="516" width="154" height="36" rx="5" fill="#9bd4c9"/>
+<text x="471" y="540" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">36.7%</text>
+<rect x="573" y="516" width="154" height="36" rx="5" fill="#edf2f5"/>
+<text x="650" y="540" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">8.7%</text>
+<rect x="732" y="516" width="154" height="36" rx="5" fill="#edf2f5"/>
+<text x="809" y="540" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">12.7%</text>
+<text x="28" y="590" font-size="16" font-weight="600" fill="#153542" text-anchor="start">Overall accuracy</text>
+<text x="312" y="590" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">98.05%</text>
+<text x="471" y="590" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">98.13%</text>
+<text x="650" y="590" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">95.98%</text>
+<text x="809" y="590" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">96.41%</text>
+<text x="28" y="626" font-size="16" font-weight="600" fill="#153542" text-anchor="start">Mean class recall</text>
+<text x="312" y="626" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">53.72%</text>
+<text x="471" y="626" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">56.30%</text>
+<text x="650" y="626" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">47.76%</text>
+<text x="809" y="626" font-size="16" font-weight="600" fill="#153542" text-anchor="middle">51.44%</text>
+<text x="28" y="660" font-size="15" font-weight="400" fill="#153542" text-anchor="start">Overall accuracy weights every row equally. Mean class recall weights each of the ten labels equally.</text>
+</g>
+</svg>

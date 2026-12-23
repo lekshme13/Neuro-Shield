@@ -1,0 +1,48 @@
+{
+  "dataset_file": "cybersecurity_intrusion_data.csv",
+  "dataset_sha256": "ef92832692c7ad45225d38f637a6a5c2d26d39a10157654b6c56c61a7850d0f7",
+  "rows": 9537,
+  "train_rows": 7629,
+  "test_rows": 1908,
+  "unique_feature_rows": 9537,
+  "shared_groups_between_train_and_test": 0,
+  "split_seed": 42,
+  "split_folds": 5,
+  "scikit_learn_version": "1.9.1",
+  "results": {
+    "random_forest": {
+      "features_after_encoding": 17,
+      "features_used_by_classifier": 17,
+      "pca_variance_retained": null,
+      "accuracy": 0.8946540880503144,
+      "macro_f1": 0.8899867040159035,
+      "attack_precision": 0.9924471299093656,
+      "attack_recall": 0.7702227432590856,
+      "roc_auc": 0.8925581860509049,
+      "false_positive_rate": 0.004739336492890996,
+      "confusion_counts": {
+        "true_negatives": 1050,
+        "false_positives": 5,
+        "false_negatives": 196,
+        "true_positives": 657
+      }
+    },
+    "pca_random_forest": {
+      "features_after_encoding": 17,
+      "features_used_by_classifier": 10,
+      "pca_variance_retained": 0.9517467732261433,
+      "accuracy": 0.8385744234800838,
+      "macro_f1": 0.8330196399345335,
+      "attack_precision": 0.8854314002828855,
+      "attack_recall": 0.7338804220398594,
+      "roc_auc": 0.8679264152725535,
+      "false_positive_rate": 0.07677725118483412,
+      "confusion_counts": {
+        "true_negatives": 974,
+        "false_positives": 81,
+        "false_negatives": 227,
+        "true_positives": 626
+      }
+    }
+  }
+}

@@ -1,0 +1,775 @@
+{
+  "source_sha256": {
+    "UNSW-NB15_1.csv": "7d851bbeabd27894ce39c8e78835c73341fc946652fb7743b9eff193b55eb511",
+    "UNSW-NB15_2.csv": "6130ad02873cc6069ae695cf2844f2e8c2e9a9a1b7532dd82ab8f202757cacf8",
+    "UNSW-NB15_3.csv": "ae990a96c3dfcd425ce2801aadb1727a34d5e0ae6d8215dbcdae60dedfaef640",
+    "UNSW-NB15_4.csv": "cdf563692d51d405541dd659ddcdad9fa01f001f05fe9fc4b67f00ca12fbc96a"
+  },
+  "rows": 2540044,
+  "labels": [
+    "Normal",
+    "Analysis",
+    "Backdoor",
+    "DoS",
+    "Exploits",
+    "Fuzzers",
+    "Generic",
+    "Reconnaissance",
+    "Shellcode",
+    "Worms"
+  ],
+  "seed": 42,
+  "class_counts": [
+    2218761,
+    2677,
+    2329,
+    16353,
+    44525,
+    24246,
+    215481,
+    13987,
+    1511,
+    174
+  ],
+  "xgboost": "3.4.1",
+  "grouped": {
+    "eligible_training_rows": 2036205,
+    "training_rows": 300000,
+    "test_rows": 503839,
+    "training_counts": [
+      261459,
+      314,
+      289,
+      1997,
+      5356,
+      2948,
+      25806,
+      1643,
+      172,
+      16
+    ],
+    "shared_groups": 0,
+    "without_ports": {
+      "rows": 503839,
+      "correct": 494022,
+      "accuracy": 0.9805156012138798,
+      "always_normal_accuracy": 0.8806781531401896,
+      "macro_f1": 0.5577754022685971,
+      "balanced_accuracy": 0.5372382214391513,
+      "false_alerts": 1450,
+      "false_per_1000_normal": 3.2678265572883802,
+      "missed_attacks": 2381,
+      "correct_attack_type_fraction": 0.8608260283770521,
+      "by_class": {
+        "Normal": {
+          "rows": 443720,
+          "correct": 442270
+        },
+        "Analysis": {
+          "rows": 475,
+          "correct": 25
+        },
+        "Backdoor": {
+          "rows": 403,
+          "correct": 27
+        },
+        "DoS": {
+          "rows": 3045,
+          "correct": 539
+        },
+        "Exploits": {
+          "rows": 8645,
+          "correct": 7419
+        },
+        "Fuzzers": {
+          "rows": 4706,
+          "correct": 2297
+        },
+        "Generic": {
+          "rows": 39719,
+          "correct": 39026
+        },
+        "Reconnaissance": {
+          "rows": 2792,
+          "correct": 2220
+        },
+        "Shellcode": {
+          "rows": 304,
+          "correct": 189
+        },
+        "Worms": {
+          "rows": 30,
+          "correct": 10
+        }
+      },
+      "confusion_true_rows_predicted_columns": [
+        [
+          442270,
+          17,
+          0,
+          6,
+          170,
+          1212,
+          1,
+          21,
+          22,
+          1
+        ],
+        [
+          85,
+          25,
+          0,
+          62,
+          296,
+          7,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          13,
+          6,
+          27,
+          61,
+          283,
+          7,
+          0,
+          3,
+          2,
+          1
+        ],
+        [
+          66,
+          6,
+          2,
+          539,
+          2316,
+          35,
+          40,
+          19,
+          22,
+          0
+        ],
+        [
+          290,
+          16,
+          5,
+          536,
+          7419,
+          101,
+          71,
+          166,
+          35,
+          6
+        ],
+        [
+          1804,
+          12,
+          0,
+          77,
+          458,
+          2297,
+          6,
+          24,
+          28,
+          0
+        ],
+        [
+          47,
+          6,
+          1,
+          65,
+          514,
+          46,
+          39026,
+          3,
+          11,
+          0
+        ],
+        [
+          18,
+          0,
+          0,
+          86,
+          456,
+          3,
+          5,
+          2220,
+          4,
+          0
+        ],
+        [
+          57,
+          0,
+          0,
+          1,
+          30,
+          20,
+          5,
+          2,
+          189,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          11,
+          0,
+          5,
+          2,
+          0,
+          10
+        ]
+      ]
+    },
+    "with_port_groups": {
+      "rows": 503839,
+      "correct": 494416,
+      "accuracy": 0.9812975970498512,
+      "always_normal_accuracy": 0.8806781531401896,
+      "macro_f1": 0.5881354774026414,
+      "balanced_accuracy": 0.5629596401080773,
+      "false_alerts": 1272,
+      "false_per_1000_normal": 2.8666726764626342,
+      "missed_attacks": 2261,
+      "correct_attack_type_fraction": 0.8644189025100217,
+      "by_class": {
+        "Normal": {
+          "rows": 443720,
+          "correct": 442448
+        },
+        "Analysis": {
+          "rows": 475,
+          "correct": 23
+        },
+        "Backdoor": {
+          "rows": 403,
+          "correct": 36
+        },
+        "DoS": {
+          "rows": 3045,
+          "correct": 636
+        },
+        "Exploits": {
+          "rows": 8645,
+          "correct": 7410
+        },
+        "Fuzzers": {
+          "rows": 4706,
+          "correct": 2309
+        },
+        "Generic": {
+          "rows": 39719,
+          "correct": 39057
+        },
+        "Reconnaissance": {
+          "rows": 2792,
+          "correct": 2248
+        },
+        "Shellcode": {
+          "rows": 304,
+          "correct": 238
+        },
+        "Worms": {
+          "rows": 30,
+          "correct": 11
+        }
+      },
+      "confusion_true_rows_predicted_columns": [
+        [
+          442448,
+          11,
+          0,
+          3,
+          129,
+          1123,
+          2,
+          3,
+          1,
+          0
+        ],
+        [
+          85,
+          23,
+          0,
+          69,
+          295,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          4,
+          36,
+          60,
+          291,
+          4,
+          1,
+          2,
+          3,
+          1
+        ],
+        [
+          60,
+          4,
+          2,
+          636,
+          2236,
+          19,
+          50,
+          23,
+          14,
+          1
+        ],
+        [
+          205,
+          12,
+          6,
+          632,
+          7410,
+          89,
+          75,
+          178,
+          32,
+          6
+        ],
+        [
+          1858,
+          8,
+          0,
+          81,
+          443,
+          2309,
+          3,
+          3,
+          1,
+          0
+        ],
+        [
+          32,
+          6,
+          1,
+          71,
+          512,
+          25,
+          39057,
+          8,
+          7,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          96,
+          432,
+          6,
+          5,
+          2248,
+          0,
+          0
+        ],
+        [
+          15,
+          0,
+          0,
+          0,
+          35,
+          9,
+          7,
+          0,
+          238,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          10,
+          1,
+          6,
+          2,
+          0,
+          11
+        ]
+      ]
+    }
+  },
+  "chronological": {
+    "eligible_training_rows": 1084844,
+    "training_rows": 300000,
+    "test_rows": 1452842,
+    "training_counts": [
+      294067,
+      129,
+      155,
+      322,
+      1510,
+      1404,
+      2006,
+      340,
+      61,
+      6
+    ],
+    "shared_groups": 0,
+    "without_ports": {
+      "rows": 1452842,
+      "correct": 1394409,
+      "accuracy": 0.9597802100985516,
+      "always_normal_accuracy": 0.7941496735364203,
+      "macro_f1": 0.4633669336780223,
+      "balanced_accuracy": 0.4776342806997639,
+      "false_alerts": 15276,
+      "false_per_1000_normal": 13.240027943080708,
+      "missed_attacks": 7130,
+      "correct_attack_type_fraction": 0.8556950258804018,
+      "by_class": {
+        "Normal": {
+          "rows": 1153774,
+          "correct": 1138498
+        },
+        "Analysis": {
+          "rows": 2151,
+          "correct": 69
+        },
+        "Backdoor": {
+          "rows": 1795,
+          "correct": 85
+        },
+        "DoS": {
+          "rows": 15186,
+          "correct": 1028
+        },
+        "Exploits": {
+          "rows": 39116,
+          "correct": 28031
+        },
+        "Fuzzers": {
+          "rows": 19195,
+          "correct": 12325
+        },
+        "Generic": {
+          "rows": 207959,
+          "correct": 204577
+        },
+        "Reconnaissance": {
+          "rows": 12228,
+          "correct": 9188
+        },
+        "Shellcode": {
+          "rows": 1288,
+          "correct": 595
+        },
+        "Worms": {
+          "rows": 150,
+          "correct": 13
+        }
+      },
+      "confusion_true_rows_predicted_columns": [
+        [
+          1138498,
+          222,
+          6,
+          772,
+          2408,
+          11446,
+          131,
+          194,
+          97,
+          0
+        ],
+        [
+          251,
+          69,
+          39,
+          148,
+          1020,
+          588,
+          2,
+          0,
+          34,
+          0
+        ],
+        [
+          131,
+          4,
+          85,
+          100,
+          868,
+          501,
+          41,
+          19,
+          46,
+          0
+        ],
+        [
+          591,
+          35,
+          310,
+          1028,
+          8201,
+          4304,
+          277,
+          87,
+          353,
+          0
+        ],
+        [
+          1281,
+          63,
+          417,
+          1277,
+          28031,
+          6005,
+          697,
+          868,
+          471,
+          6
+        ],
+        [
+          4427,
+          10,
+          47,
+          160,
+          1889,
+          12325,
+          115,
+          104,
+          118,
+          0
+        ],
+        [
+          242,
+          12,
+          50,
+          294,
+          1839,
+          835,
+          204577,
+          27,
+          83,
+          0
+        ],
+        [
+          109,
+          6,
+          62,
+          239,
+          1785,
+          764,
+          25,
+          9188,
+          50,
+          0
+        ],
+        [
+          94,
+          0,
+          0,
+          133,
+          191,
+          161,
+          32,
+          82,
+          595,
+          0
+        ],
+        [
+          4,
+          0,
+          0,
+          12,
+          100,
+          12,
+          5,
+          2,
+          2,
+          13
+        ]
+      ]
+    },
+    "with_port_groups": {
+      "rows": 1452842,
+      "correct": 1400709,
+      "accuracy": 0.9641165384811287,
+      "always_normal_accuracy": 0.7941496735364203,
+      "macro_f1": 0.5106304090221846,
+      "balanced_accuracy": 0.5144339058928846,
+      "false_alerts": 14705,
+      "false_per_1000_normal": 12.745130328816561,
+      "missed_attacks": 6128,
+      "correct_attack_type_fraction": 0.874851204408362,
+      "by_class": {
+        "Normal": {
+          "rows": 1153774,
+          "correct": 1139069
+        },
+        "Analysis": {
+          "rows": 2151,
+          "correct": 16
+        },
+        "Backdoor": {
+          "rows": 1795,
+          "correct": 62
+        },
+        "DoS": {
+          "rows": 15186,
+          "correct": 1092
+        },
+        "Exploits": {
+          "rows": 39116,
+          "correct": 32435
+        },
+        "Fuzzers": {
+          "rows": 19195,
+          "correct": 13236
+        },
+        "Generic": {
+          "rows": 207959,
+          "correct": 204681
+        },
+        "Reconnaissance": {
+          "rows": 12228,
+          "correct": 9253
+        },
+        "Shellcode": {
+          "rows": 1288,
+          "correct": 846
+        },
+        "Worms": {
+          "rows": 150,
+          "correct": 19
+        }
+      },
+      "confusion_true_rows_predicted_columns": [
+        [
+          1139069,
+          38,
+          0,
+          439,
+          1792,
+          12361,
+          12,
+          48,
+          15,
+          0
+        ],
+        [
+          377,
+          16,
+          25,
+          94,
+          1431,
+          207,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          82,
+          1,
+          62,
+          113,
+          1274,
+          196,
+          26,
+          14,
+          27,
+          0
+        ],
+        [
+          462,
+          8,
+          194,
+          1092,
+          11316,
+          1659,
+          255,
+          126,
+          74,
+          0
+        ],
+        [
+          1067,
+          16,
+          225,
+          1396,
+          32435,
+          2301,
+          622,
+          912,
+          134,
+          8
+        ],
+        [
+          3807,
+          1,
+          26,
+          146,
+          1945,
+          13236,
+          15,
+          14,
+          5,
+          0
+        ],
+        [
+          203,
+          1,
+          29,
+          252,
+          2272,
+          435,
+          204681,
+          44,
+          41,
+          1
+        ],
+        [
+          72,
+          2,
+          34,
+          255,
+          2287,
+          306,
+          19,
+          9253,
+          0,
+          0
+        ],
+        [
+          56,
+          0,
+          0,
+          107,
+          186,
+          55,
+          38,
+          0,
+          846,
+          0
+        ],
+        [
+          2,
+          0,
+          0,
+          4,
+          89,
+          12,
+          17,
+          4,
+          3,
+          19
+        ]
+      ]
+    }
+  }
+}
