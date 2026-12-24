@@ -39,6 +39,14 @@ jobs:
 
       - name: Prepare an Android 15 virtual device
         run: |
+          # This disposable GitHub runner only needs the Android toolchain.
+          test "$RUNNER_ENVIRONMENT" = github-hosted
+          sudo rm -rf -- /usr/share/dotnet /usr/local/.ghcup /opt/hostedtoolcache/CodeQL
+          df -h "$RUNNER_TEMP"
+          mkdir -p "$HOME/.gradle"
+          printf '%s\n' 'org.gradle.jvmargs=-Xmx3g -XX:MaxMetaspaceSize=768m' \
+            'org.gradle.workers.max=2' 'kotlin.compiler.execution.strategy=in-process' \
+            >> "$HOME/.gradle/gradle.properties"
           test -c /dev/kvm
           if [[ ! -w /dev/kvm ]]; then
             sudo chown "$(id -u)" /dev/kvm
@@ -49,6 +57,11 @@ jobs:
           mkdir -p "$ANDROID_AVD_HOME"
           avdmanager create avd --name neuro_demo --package "$IMAGE" --device pixel_6 \
             --path "$ANDROID_AVD_HOME/neuro_demo.avd" <<< no
+          config="$ANDROID_AVD_HOME/neuro_demo.avd/config.ini"
+          test -s "$config"
+          sed -i -E '/^(disk.dataPartition.size|hw.ramSize|hw.lcd.width|hw.lcd.height|hw.lcd.density)\s*=/d' "$config"
+          printf '%s\n' 'disk.dataPartition.size=2048M' 'hw.ramSize=2048' \
+            'hw.lcd.width=720' 'hw.lcd.height=1600' 'hw.lcd.density=280' >> "$config"
           # Some SDK versions put the AVD index in a separate configuration folder.
           if [[ ! -s "$ANDROID_AVD_HOME/neuro_demo.ini" ]]; then
             test -s "$ANDROID_AVD_HOME/neuro_demo.avd/config.ini"
@@ -66,7 +79,7 @@ jobs:
           flutter pub get --enforce-lockfile
           emulator -list-avds | grep -Fx neuro_demo
           adb start-server
-          emulator -avd neuro_demo -port 5554 -no-window -no-audio -no-boot-anim -no-snapshot \
+          emulator -avd neuro_demo -port 5554 -no-window -no-audio -no-boot-anim -no-snapshot -no-metrics \
             -gpu swiftshader -memory 2048 -cores 2 -camera-back none -camera-front none \
             > "$RUNNER_TEMP/emulator.log" 2>&1 &
           emulator_pid=$!
