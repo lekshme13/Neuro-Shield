@@ -7,7 +7,17 @@ Neuro Shield helps people review saved network traffic for signs of an attack. I
 | Android prototype | Flutter and Kotlin run a Random Forest through ONNX Runtime. Import a CSV, filter and sort scores, explain a flag or export a report. | [Try the demo](#try-the-android-app) · [Model card](MODEL_CARD.md) |
 | Python research | Two XGBoost models first flag suspicious flows and then identify an attack type. The study compares later traffic with a mixed sample. | [Results and code](docs/two-stage.md) · [Chart](docs/two-stage.svg) |
 
-**Project status** — The first Android emulator test is pending. The app uses nine session fields and returns a review flag. The research model uses 41 flow fields and runs separately in Python. Both work on saved records. No live network monitoring is included.
+The Android app uses nine session fields and returns a review flag. The research model uses 41 flow fields and runs separately in Python. Both work on saved records. No live network monitoring is included.
+
+## Android demo
+
+The [Android 15 emulator test](https://github.com/lekshme13/Neuro-Shield/actions/runs/51524840252) passed. The app scored six sessions, flagged records 2 and 4 at a cutoff of 0.65 and explained why record 2 was flagged. The screenshots below came from that run.
+
+| Import or try the demo | Review scores | Filter flagged rows | Explain record 2 |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/01-import.png" width="210" alt="Opening screen with Import CSV and Try Demo"> | <img src="docs/screenshots/02-summary.png" width="210" alt="Six sessions scanned and two flagged"> | <img src="docs/screenshots/03-flagged.png" width="210" alt="Filtered list showing records 2 and 4"> | <img src="docs/screenshots/04-explanation.png" width="210" alt="Failed logins, login attempts and IP reputation raised the score for record 2"> |
+
+[Run the demo](#try-the-android-app) · [Browse the app source](app/lib/) · [See test coverage](docs/android-validation.md) · [Explore the research](docs/two-stage.md)
 
 ## Does a second model improve attack identification?
 
@@ -56,7 +66,7 @@ Weighted LightGBM caught 298 more attacks than the binary baseline with 16 fewer
 
 ## Try the Android app
 
-**Without Android Studio**, use the [private GitHub Actions test](docs/android-validation.md#run-in-a-private-github-repository). It launches an Android 15 emulator and saves four screenshots after the demo passes. This check is manual and is skipped in public repositories.
+**Without Android Studio**, follow the [cloud test guide](docs/android-validation.md#run-in-a-private-github-repository) in a private copy of this repository. The emulator workflow runs manually and skips public repositories.
 
 For the automated check, start one Android emulator and run `.\check-android.ps1` from the project folder in PowerShell. Add `-Screenshots` to save the four demo screens after a successful run. See [Android verification](docs/android-validation.md) for setup and manual commands.
 
@@ -76,7 +86,7 @@ Tap **Export CSV** to save every record in the current view, including rows belo
 
 Tap **Why flagged?** on a flagged record to see the three largest score changes. For demo record 2, failed logins, login attempts and IP reputation have the largest effects. The [explanation method](MODEL_CARD.md#how-the-app-explains-a-flag) describes the comparison and its limits.
 
-See the [Android test and profiling guide](docs/android-validation.md) for the import and airplane-mode checks. The first emulator run is pending.
+The [Android test and profiling guide](docs/android-validation.md) covers the remaining manual checks for CSV import, export and airplane mode.
 
 ## Step 1 · Train and evaluate both models
 

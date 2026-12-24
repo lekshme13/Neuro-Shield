@@ -1,11 +1,17 @@
 # Android verification and profiling
 
+## Verified Android demo
+
+The [GitHub Actions run](https://github.com/lekshme13/Neuro-Shield/actions/runs/51524840252) passed on December 24, 2026, using Flutter 3.50.2 and an Android 15 x86_64 emulator with a Pixel 6 profile. The [tested commit](https://github.com/lekshme13/Neuro-Shield/commit/86bebadf56d8aeb3a34576c1f1014875c753ffbe) uses the bundled Random Forest ONNX model.
+
+The app scored all six demo records. The filter retained the original numbers 2 and 4, both with scores of 0.9900. For record 2, the test checked the three leading factors and the increase of 0.2116 from failed logins. See the [captured screens](screenshots/).
+
+Manual file import, export, airplane mode and physical device performance remain unverified. The separate Python research models are outside the scope of this app test.
+
 ## Run in a private GitHub repository
 
-**Status** — The cloud test is prepared. A successful Android run is still pending. This test checks the offline Android app with the bundled ONNX model. The separate Python research models are outside its scope.
-
 1. Use a **private** repository with Actions enabled. Keep it private while testing. Review [GitHub Actions usage and billing](https://docs.github.com/en/billing/concepts/product-billing/github-actions) first. The job runs on a standard Ubuntu runner with a 40-minute timeout. Private runs consume your account's included usage and may incur charges if you exceed it.
-2. Place the contents of the extracted folder on the default branch. The repository root must contain `.github/workflows/android-demo.yml`, `app/` and `neuro-shield.onnx`. A ZIP uploaded as one file cannot trigger the workflow. The separate private demo package contains only the demo workflow and app files. The full research project also runs its existing Python and Flutter checks on push.
+2. Place the extracted project files on the default branch. The repository root must contain `.github/workflows/android-demo.yml`, `app/` and `neuro-shield.onnx`. A ZIP uploaded as one file cannot trigger the workflow. The Python and Flutter checks run automatically on push.
 3. Open **Actions → Private Android demo → Run workflow**. Select the default branch and click **Run workflow**. See [GitHub's manual run guide](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow).
 4. Open the run. Confirm that the **demo** job passed and the summary identifies the tested commit. A skipped or cancelled job does not count. Download **neuro-shield-demo** under Artifacts within three days. Review the import, summary, filtered list and explanation screenshots before using them.
 
@@ -15,7 +21,7 @@ If the job fails, open the first failed step. A package or emulator startup erro
 
 ## Verify the app on a local emulator
 
-**Release check pending.** On the computer with Android Studio, install Flutter 3.50.2 and Android SDK Platform 36. Extract the complete source ZIP. Open Device Manager in Android Studio, start one Android emulator and wait for its home screen. Open a terminal in the folder containing `README.md` and `neuro-shield.onnx`. Run `flutter doctor -v` to check the Android toolchain. The first build needs internet access to download dependencies.
+Install Flutter 3.50.2 and Android SDK Platform 36. Clone the project or extract the complete source ZIP. Open Device Manager in Android Studio, start one Android emulator and wait for its home screen. Open a terminal in the folder containing `README.md` and `neuro-shield.onnx`. Run `flutter doctor -v` to check the Android toolchain. The first build needs internet access to download dependencies.
 
 On Windows, run the [PowerShell check](../check-android.ps1) from that folder.
 
